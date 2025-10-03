@@ -17,5 +17,8 @@ export class HomeGallery {
     'https://res.cloudinary.com/dbugu6aej/image/upload/v1759136968/Innotech_Gallery5_p0atum.jpg',
     'https://res.cloudinary.com/dbugu6aej/image/upload/v1759137613/Innotech_Gallery8_xdbwox.jpg',
     'https://res.cloudinary.com/dbugu6aej/image/upload/v1759137613/Innotech_Gallery9_nwccz2.jpg',
+    'https://res.cloudinary.com/dccufw6lh/image/upload/v1759522094/Picture3_gyo3pa.jpg',
+    'https://res.cloudinary.com/dccufw6lh/image/upload/v1759522094/Picture1_byu9rr.jpg',
+    'https://res.cloudinary.com/dccufw6lh/image/upload/v1759522094/Picture2_c8vmri.jpg'
   ];
 }

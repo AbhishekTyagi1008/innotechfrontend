@@ -10,6 +10,7 @@ import { DialogModule } from 'primeng/dialog';
 export class HomeStatements {
   categories = [
     {
+      categoryLabel: "Category 1: Project Category",
       title: 'Smart Solutions, Smarter Society',
       description:
         'E-projects focused on web, APIs, mobile apps, cyber security, bioinformatics, and support solutions for a smarter society.',
@@ -48,6 +49,7 @@ export class HomeStatements {
       ],
     },
     {
+      categoryLabel: "Category 2: Project Category",
       title: 'AI Solutions for Automation',
       description:
         'AI-based projects focusing on automation, agentic AI, and generative AI solutions.',
@@ -80,6 +82,7 @@ export class HomeStatements {
       ],
     },
     {
+      categoryLabel: "Category 3: Project Category",
       title: 'Automation and Robotics',
       description:
         'IoT, robotics, sensors, manufacturing, and computer vision projects for real-world automation.',
@@ -119,6 +122,7 @@ export class HomeStatements {
       ],
     },
     {
+      categoryLabel: "Category 4: Project Category",
       title: 'From Concept to Reality',
       description:
         'Projects transforming concepts into reality with drones, EVs, medical devices, space, and green energy.',
@@ -157,6 +161,7 @@ export class HomeStatements {
       ],
     },
     {
+      categoryLabel: "Category 5: Startup & Business Innovation",
       title: 'Start Small, Scale Big, Sustain Always',
       description:
         'Start-up ideas, productivity, and business models for sustainable economic growth.',
@@ -196,6 +201,7 @@ export class HomeStatements {
       ],
     },
     {
+      categoryLabel: "Category 6: First-Year Innovators",
       title: 'Gen Z to Budding Engineers',
       description: 'Prototypes and innovative solutions exclusively from first-year students.',
       icon: '👩‍🎓',
@@ -226,6 +232,7 @@ export class HomeStatements {
       ],
     },
     {
+      categoryLabel: "Category 7: Poster & Creative Visionary",
       title: 'Creative Visions for a Sustainable Future',
       description:
         'Posters, models, and infrastructural designs with social, ethical, and environmental focus.',

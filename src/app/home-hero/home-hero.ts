@@ -15,7 +15,7 @@ export class HomeHero {
     { number: '500+', label: 'Participants' },
     { number: '100+', label: 'Teams' },
     // { number: '7', label: 'Categories' },
-    { number: '₹3L+', label: 'Prize Pool' },
+    { number: '₹2.6L+', label: 'Prize Pool' },
     { number: '100+', label: 'Awards' },
   ];
 
