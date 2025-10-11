@@ -152,7 +152,7 @@ export class StudentForm {
 
       error: (err) => {
         console.warn('API Error:', err);
-
+        alert(`⚠️ Fill manually Error: ${err.error?.error || 'Something went wrong!'}`);
         // ✅ If 404 or not found → Show empty editable form
         this.studentForm.reset();
         this.studentForm.patchValue({

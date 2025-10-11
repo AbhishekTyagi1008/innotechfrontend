@@ -1,10 +1,31 @@
-export const environment = {
+export const environment = 
+{
   firebase: {
-    apiKey: 'AIzaSyB1brp2Dh4UIKjE4mtClvq99t95B_Po5jY',
-    authDomain: 'innotech-test-cecb6.firebaseapp.com',
-    projectId: 'innotech-test-cecb6',
-    storageBucket: 'innotech-test-cecb6.firebasestorage.app',
-    messagingSenderId: '980884106603',
-    appId: '1:980884106603:web:3aca00a3e8741ef7ef702e',
+  apiKey: "AIzaSyAm4mBn0E2yzbnVRwatW64Z8xQw8w5Lka0",
+  authDomain: "innotech-e78df.firebaseapp.com",
+  projectId: "innotech-e78df",
+  storageBucket: "innotech-e78df.firebasestorage.app",
+  messagingSenderId: "112038005587",
+  appId: "1:112038005587:web:94bca99d0cb488f2b66fa6"
   },
 };
+
+/*
+// Import the functions you need from the SDKs you need
+import { initializeApp } from "firebase/app";
+// TODO: Add SDKs for Firebase products that you want to use
+// https://firebase.google.com/docs/web/setup#available-libraries
+
+// Your web app's Firebase configuration
+const firebaseConfig = {
+  apiKey: "AIzaSyAm4mBn0E2yzbnVRwatW64Z8xQw8w5Lka0",
+  authDomain: "innotech-e78df.firebaseapp.com",
+  projectId: "innotech-e78df",
+  storageBucket: "innotech-e78df.firebasestorage.app",
+  messagingSenderId: "112038005587",
+  appId: "1:112038005587:web:94bca99d0cb488f2b66fa6"
+};
+
+// Initialize Firebase
+const app = initializeApp(firebaseConfig);
+ */

@@ -15,21 +15,30 @@ import Aura from '@primeuix/themes/aura';
 
 import { routes } from './app.routes';
 import { provideClientHydration, withEventReplay } from '@angular/platform-browser';
-import { provideHttpClient } from '@angular/common/http';
+import { provideHttpClient, withFetch } from '@angular/common/http';  // ✅ added withFetch
 
 export const appConfig: ApplicationConfig = {
   providers: [
     provideBrowserGlobalErrorListeners(),
     provideZonelessChangeDetection(),
+
+    // ✅ Initialize Firebase
     provideFirebaseApp(() => initializeApp(environment.firebase)),
+
+    // ✅ Provide Firebase Auth
+    provideAuth(() => getAuth()),
+
+    // ✅ Fix the fetch() warning by enabling Fetch API
+    provideHttpClient(withFetch()),
+
+    // ✅ Keep your existing configs
     provideAnimationsAsync(),
     providePrimeNG({
       theme: {
         preset: Aura,
       },
     }),
-    provideHttpClient(),
-    provideAuth(() => getAuth()),
+
     provideRouter(routes),
     provideClientHydration(withEventReplay()),
   ],
